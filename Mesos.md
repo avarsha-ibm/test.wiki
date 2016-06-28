@@ -8,7 +8,7 @@ i) When following the steps below please use a standard permission user unless o
 ii) A directory  ```/<source_root>/ ``` will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it. 
 
 ### Section 1: Install the following dependencies
-SLES12SP1:
+SLES12(SP1):
 ```
 sudo zypper install -y wget tar gcc gcc-c++ git patch java-1_8_0-openjdk-devel libzypp-devel libapr1 libapr1-devel subversion subversion-devel cyrus-sasl-devel cyrus-sasl-crammd5 python-devel libclang
 ```
@@ -22,9 +22,9 @@ Ubuntu:
 apt-get install -y tar wget git build-essential python-dev openjdk-8-jdk libcurl4-nss-dev libsasl2-dev libsasl2-modules maven libapr1-dev libsvn-dev zlib1g-dev libssl-dev
 ```
 
-##### Set environment variables on SLES12SP1 and RHEL7 only:
+##### Set environment variables on SLES12(SP1) and RHEL7 only:
 
-SLES12SP1:
+SLES12(SP1):
 ```
 export JAVA_HOME=/usr/lib64/jvm/java-1.8.0
 export PATH=/usr/lib64/jvm/java-1.8.0/bin:$PATH
