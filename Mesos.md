@@ -54,7 +54,8 @@ cd build
 ../configure
 ```
 ### Section 3: Create and apply patch
-Create a mesos_patch file in ```/<source_root>/mesos-0.28.0/``` folder, with the content in attached file.
+Create a mesos_patch file in ```/<source_root>/mesos-0.28.0/``` folder, with the content from [here] (https://github.com/avarsha-ibm/test/wiki/patch-file)
+
 Apply patch
 ```
 cd /<source_root>/mesos-0.28.0/
